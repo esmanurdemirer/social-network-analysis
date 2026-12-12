@@ -1,4 +1,11 @@
-# Social Network Analysis Engine
+#  Social Network Analysis Engine
+
+![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Algorithms](https://img.shields.io/badge/Focus-Graph%20Theory%20%26%20BFS-blue?style=flat-square)
+![Data Structures](https://img.shields.io/badge/Implementation-From%20Scratch-success?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+A lightweight Social Network Analysis (SNA) engine developed in Java, modeling user relationships as an **Undirected Graph** and implementing core data structures (`CustomQueue`, `MinHeap`) and graph traversal algorithms completely from scratch without external data-structure libraries.
 
 A lightweight **Social Network Analysis (SNA)** engine developed in **Java**, modeling user relationships as an **Undirected Graph** and implementing core data structures and graph traversal algorithms completely from scratch without external data-structure libraries.
 
